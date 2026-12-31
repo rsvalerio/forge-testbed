@@ -1,0 +1,3 @@
+# No cog.toml, so forge's bump.yml releases this repository with `ops bump`
+# (forge docs/consuming.md, "Releasing with ops"). The defaults are what it needs.
+[bump]
