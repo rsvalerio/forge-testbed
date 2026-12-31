@@ -2,9 +2,9 @@
 //! in a Homebrew formula and a `.deb`.
 //!
 //! It prints its own version because that is the cheapest end-to-end check that the whole
-//! chain agreed on one number: cocogitto computed it, `cargo set-version` wrote it, dist
-//! built from it, and the tag points at it. A released binary reporting the wrong version
-//! means one of those four disagreed.
+//! chain agreed on one number: `ops bump` computed and wrote it, dist built from it, and the
+//! tag points at it. A released binary reporting the wrong version means one of those three
+//! disagreed.
 
 fn main() {
     println!("{}", testbed_util::banner());

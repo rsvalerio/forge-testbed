@@ -29,7 +29,7 @@ jobs:
       # the tag its real consumers pin.
       major-tag: v1
       release-workflow: release.yml
-      # Install cocogitto and cargo-edit at this repo's mise.toml pins instead of forge's
+      # Install ops at this repo's mise.toml pin instead of forge's
       # (forge TASK-0052). No other caller passes it, so this is where the path runs; the
       # install step's log names the file each version came from.
       tool-pins: repo
