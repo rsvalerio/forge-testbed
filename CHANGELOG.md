@@ -2,6 +2,17 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v0.1.3](https://github.com/rsvalerio/forge-testbed/compare/1f9ed452c9226deb4ff6ab5aa8e3bfd475fbbbaa..v0.1.3) - 2026-12-31
+#### Bug Fixes
+- (**bump**) release with ops bump instead of cocogitto (#9) - ([110b46c](https://github.com/rsvalerio/forge-testbed/commit/110b46c8f05a864b83d46af086426bde19793c87)) - Rodrigo Valeri
+#### Continuous Integration
+- (**bump**) install tools at this repo's mise.toml pins (tool-pins: repo) (#8) - ([20b4b60](https://github.com/rsvalerio/forge-testbed/commit/20b4b60b2b94ab2e5444f3db99db73886de1f6f7)) - Rodrigo Valeri, Claude Opus 5.5 (1M context)
+- pin cargo-edit for rust-ci's `ops qa` job (#7) - ([80b0b6b](https://github.com/rsvalerio/forge-testbed/commit/80b0b6b9fe7db0096943f5b55bfa2c60ff518fe1)) - Rodrigo Valeri, Claude Opus 5.5 (1M context)
+- install rust-ci's tools from mise.toml, grant publish-crates id-token (#6) - ([3c4e9b2](https://github.com/rsvalerio/forge-testbed/commit/3c4e9b2b3c2e54ce41a14ff70aa0a4f7c046d686)) - Rodrigo Valeri, Claude Opus 5.5 (1M context)
+- exercise forge rust-ci after use-sccache - ([1f9ed45](https://github.com/rsvalerio/forge-testbed/commit/1f9ed452c9226deb4ff6ab5aa8e3bfd475fbbbaa)) - Rodrigo Valeri, Claude Opus 5 (1M context)
+
+- - -
+
 ## [v0.1.2](https://github.com/rsvalerio/forge-testbed/compare/c12f9342633dac4d2206f88854ec48448089adf3..v0.1.2) - 2026-08-17
 #### Bug Fixes
 - (**dist**) define the dist profile so release builds can run (#4) - ([c12f934](https://github.com/rsvalerio/forge-testbed/commit/c12f9342633dac4d2206f88854ec48448089adf3)) - Rodrigo Valeri

@@ -11,7 +11,7 @@ authors.workspace = true
 
 [dependencies]
 testbed-core.workspace = true
-testbed-util = { path = "../testbed-util", version = "0.1.2" }
+testbed-util = { path = "../testbed-util", version = "0.1.3" }
 
 [[bin]]
 name = "testbed-cli"
